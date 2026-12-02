@@ -433,3 +433,59 @@ footer h2 {
         padding: 40px 5%;
     }
 }
+
+input[type=checkbox] {
+  display: none;
+}
+
+input[type=checkbox] + label:before {
+  font-family: FontAwesome;
+  display: inline-block;
+
+  content: "\f0c8";
+  letter-spacing: 10px;
+  font-size: 20px;
+}
+
+input[type=checkbox]:checked + label:before {
+  content: "\f14a";
+}
+
+
+.menu-details img {
+  width: 100%;
+}
+
+.menu-details h1 {
+  font-size: 25px;
+  text-align: center;
+  border: 5px solid #1a1a1a;
+  margin: 10px;
+  padding: 5px;
+}
+
+.menu-details h2 {
+  font-size: 20px;
+  text-align: left;
+  margin: 0;
+  margin-left: 25px;
+}
+
+.menu-details-info {
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+.menu-details-info p {
+  font-size: 13px;
+  display: inline-block;
+}
+
+.menu-details-extras label {
+  line-height: 25px;
+  margin-left: 15px;
+}
+
+.menu-details-options {
+  padding-top: 20px;
+}
