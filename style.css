@@ -868,7 +868,7 @@ footer {
     background-color: #153f32;
     color: #ffffff;
     text-align: center;
-    padding: 15px;
+    padding: 10px;
     width: 100%;
     box-sizing: border-box;
     position: fixed;
@@ -878,6 +878,15 @@ footer {
 
 .message-thankyou {
  background-image: url("images/elegant-marble-port.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.about us {
+     background-image: url("images/elegant-marble-port.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
