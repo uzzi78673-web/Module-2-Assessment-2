@@ -864,4 +864,14 @@ nav {
     font-weight: bold;
     border-radius: 5px;
 }
-
+footer {
+    background-color: #153f32;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    width: 100%;
+    box-sizing: border-box;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
