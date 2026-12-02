@@ -781,3 +781,55 @@ nav {
     background-repeat: no-repeat;
     background-size: cover;
 }
+/* Thank You Page Background */
+
+.thank-you-page {
+    background-image: url("images/elegant-marble-port.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Thank You Box */
+
+.thank-you-container {
+    max-width: 650px;
+    margin: 80px auto;
+    padding: 40px;
+    text-align: center;
+    background-color: rgba(21, 63, 50, 0.90);
+    border: 2px solid #d6b36a;
+    border-radius: 12px;
+    color: white;
+}
+
+.thank-you-container h2 {
+    color: #d6b36a;
+    font-size: 30px;
+}
+
+.thank-you-container p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* Homepage Button */
+
+.home-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #d6b36a;
+    color: #153f32;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.home-button:hover {
+    background-color: white;
+    color: #153f32;
+}
+
