@@ -531,15 +531,114 @@ nav {
     text-align: center;
 }
 
-nav a {
+
+/* ORDER PAGE */
+
+.order-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #153f32;
     color: white;
-    text-decoration: none;
-    padding: 12px 18px;
+}
+
+.order-container h2 {
+    text-align: center;
+    color: #f5d58a;
+    font-size: 30px;
+}
+
+.order-container h3 {
+    text-align: center;
+    color: #f5d58a;
+    margin-top: 30px;
+    border-bottom: 1px solid #d6b36a;
+    padding-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px;
+    margin: 8px 0;
+    background-color: #205342;
+    border-radius: 5px;
+    flex-wrap: wrap;
+}
+
+.order-item label {
+    flex: 1;
+    min-width: 200px;
+}
+
+.order-item input[type="checkbox"],
+.extras-list input[type="checkbox"] {
+    margin-right: 10px;
+    width: 17px;
+    height: 17px;
+}
+
+.order-item input[type="number"] {
+    width: 65px;
+    padding: 6px;
+}
+
+.order-item select {
+    padding: 6px;
+}
+
+.extras-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.extras-list li {
+    padding: 10px;
+    margin: 6px 0;
+    background-color: #205342;
+    border-radius: 5px;
+}
+
+.order-container textarea {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+.order-button {
+    display: block;
+    margin: 25px auto;
+    padding: 14px 35px;
+    background-color: #d6b36a;
+    color: #153f32;
+    border: none;
+    border-radius: 5px;
     font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
 }
 
-nav a:hover {
-    color: #d6b36a;
-    text-decoration: underline;
+.order-button:hover {
+    background-color: #f5d58a;
 }
 
+@media screen and (max-width: 600px) {
+    .order-container {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .order-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
