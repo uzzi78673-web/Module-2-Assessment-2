@@ -904,3 +904,59 @@ footer {
     background-attachment: fixed;
     min-height: 100vh;
 }
+
+
+    
+/* ORDER PAGE BACKGROUND */
+
+.order-page {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-image: url("images/elegant-marble-port.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ORDER PAGE NAVIGATION */
+
+.order-page nav {
+    background-color: #153f32;
+    padding: 15px;
+    text-align: center;
+    margin: 0;
+}
+
+/* ORDER CONTAINER */
+
+.order-page .order-container {
+    max-width: 1000px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #153f32;
+    color: white;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* ORDER HEADING */
+
+.order-page .order-container h2 {
+    text-align: center;
+    color: #f5d58a;
+    font-size: 30px;
+}
+
+/* ORDER SECTIONS */
+
+.order-page .order-container h3 {
+    text-align: center;
+    color: #f5d58a;
+    margin-top: 30px;
+    border-bottom: 1px solid #d6b36a;
+    padding-bottom: 10px;
+}
+
