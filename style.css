@@ -773,3 +773,11 @@ nav {
 .menu-item-list p {
     font-size: 16px;
 }
+
+.body-meals {
+    background-image: url('images/elegant-marble-land.jpg');
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
