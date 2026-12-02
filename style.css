@@ -870,10 +870,10 @@ footer {
     text-align: center;
     padding: 10px;
     width: 80%;
-    margin: 0 auto;
+    margin: 30px auto 10px auto;
+    border-radius: 8px;
     box-sizing: border-box;
-    bottom: 0;
-    left: 0;
+    position: relative;
 }
 
 .message-thankyou {
