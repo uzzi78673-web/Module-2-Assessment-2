@@ -643,55 +643,69 @@ nav {
     }
 }
 
+
 .header i {
-  float: left;
-  padding: 17px 0px 0px 17px;
-  color: #ffffff;
-}  
+    float: left;
+    padding: 17px 0px 0px 17px;
+    color: #ffffff;
+}
 
 .menu-details img {
-  width: 100%;
+    width: 100%;
 }
 
 .menu-details h1 {
-  font-size: 25px;
-  text-align: center;
-  border: 5px solid #1a1a1a;
-  margin: 10px;
-  padding: 5px;
+    font-size: 25px;
+    text-align: center;
+    border: 5px solid #1a1a1a;
+    margin: 10px;
+    padding: 5px;
 }
 
 .menu-details h2 {
-  font-size: 20px;
-  text-align: left;
-  margin: 0;
-  margin-left: 25px;
+    font-size: 20px;
+    text-align: left;
+    margin: 0;
+    margin-left: 25px;
 }
 
 .menu-details-info {
-  margin-left: 30px;
-  margin-right: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
 }
 
 .menu-details-info p {
-  font-size: 13px;
-  display: inline-block;
-    text-align: center;
+    font-size: 13px;
+    display: inline-block;
+    text-align: left;
+}
+
+.menu-details-description {
+    text-align: left;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.menu-details-description p {
+    text-align: left;
+    line-height: 1.6;
+}
+
+.menu-details-options {
+    text-align: left;
+    padding-left: 20px;
 }
 
 .menu-details-options label {
-  line-height: 25px;
-  margin-left: 15px;
-text-align: center;
+    line-height: 25px;
+    margin-left: 15px;
+    text-align: left;
 }
 
 .menu-details-extra {
-  padding-top: 20px;
-text-align: center;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 30px;
+    text-align: left;
 }
 
-.menu-details-extra {
-  padding-left: 20px;
-  padding-bottom: 30px;
-
-}
