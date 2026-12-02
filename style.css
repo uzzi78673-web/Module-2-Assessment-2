@@ -1,4 +1,3 @@
-
 /* GENERAL SETTINGS */
 
 * {
@@ -293,96 +292,8 @@ footer h2 {
     .page-banner h2 {
         font-size: 28px;
     }
-
-    /* ORDER PAGE */
-
-.order-container {
-    max-width: 800px;
-    width: 90%;
-    margin: 40px auto;
-    padding: 30px;
-    background-color: #f7f3e9;
-    border-radius: 12px;
-    box-sizing: border-box;
 }
-
-.order-container h2 {
-    color: #183d30;
-    text-align: center;
-}
-
-.order-container h3 {
-    color: #183d30;
-    margin-top: 25px;
-}
-
-.extras-list {
-    list-style-type: square;
-    padding-left: 25px;
-}
-
-.extras-list li {
-    margin: 15px 0;
-    font-size: 16px;
-}
-
-.extras-list input {
-    margin-right: 10px;
-}
-
-.order-container textarea {
-    width: 100%;
-    padding: 12px;
-    margin-top: 10px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-family: Arial, sans-serif;
-    font-size: 15px;
-    box-sizing: border-box;
-    resize: vertical;
-}
-
-.order-button,
-.home-button {
-    display: inline-block;
-    background-color: #183d30;
-    color: white;
-    padding: 14px 25px;
-    margin-top: 20px;
-    border: none;
-    border-radius: 6px;
-    text-decoration: none;
-    font-size: 16px;
-    cursor: pointer;
-}
-
-.order-button:hover,
-.home-button:hover {
-    background-color: #a47a2c;
-}
-
-/* THANK YOU PAGE */
-
-.thank-you-container {
-    max-width: 700px;
-    width: 90%;
-    margin: 70px auto;
-    padding: 40px 25px;
-    background-color: #f7f3e9;
-    border-radius: 12px;
-    text-align: center;
-    box-sizing: border-box;
-}
-
-.thank-you-container h2 {
-    color: #183d30;
-    font-size: 30px;
-}
-
-.thank-you-container p {
-    line-height: 1.7;
-}
-
+   
 /* RESPONSIVE DESIGN */
 
 @media screen and (max-width: 768px) {
@@ -432,12 +343,7 @@ footer h2 {
     }
 }
 
-    .menu-section {
-        padding: 40px 5%;
-    }
-}
-
-.meal-card {
+   .meal-card {
     background-color: #153f32;
     color: white;
     padding: 20px;
@@ -511,19 +417,13 @@ footer h2 {
         width: 100%;
     }
 }
-nav {
-    background-color: #153f32;
-    padding: 15px;
-    text-align: center;
-}
-
 
 /* ORDER PAGE */
 
 .order-container {
     max-width: 1000px;
     width: 90%;
-    margin: 0 auto 30px auto;
+    margin: 30px auto;
     padding: 25px;
     background-color: #153f32;
     color: white;
@@ -629,6 +529,7 @@ nav {
         align-items: flex-start;
         flex-direction: column;
     }
+}
 
 .back arrow {
     float: left;
@@ -795,29 +696,6 @@ nav {
     min-height: 100vh;
 }
 
-/* Thank You Box */
-
-.thank-you-container {
-    max-width: 650px;
-    margin: 80px auto;
-    padding: 40px;
-    text-align: center;
-    background-color: rgba(21, 63, 50, 0.90);
-    border: 2px solid #d6b36a;
-    border-radius: 12px;
-    color: white;
-}
-
-.thank-you-container h2 {
-    color: #d6b36a;
-    font-size: 30px;
-}
-
-.thank-you-container p {
-    font-size: 17px;
-    line-height: 1.7;
-}
-
 /* Homepage Button */
 
 .home-button {
@@ -867,16 +745,6 @@ nav {
     font-weight: bold;
     border-radius: 5px;
 }
-footer {
-    background-color: #153f32;
-    color: #ffffff;
-    text-align: center;
-    padding: 15px;
-    width: 100%;
-    margin: 0;
-    box-sizing: border-box;
-    position: relative;
-}
 
 .message-thankyou {
  background-image: url("images/elegant-marble-port.jpg");
@@ -896,17 +764,6 @@ footer {
     min-height: 100vh;
 }
 
-.order-page {
-    background-image: url("images/elegant-marble-port.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    min-height: 100vh;
-}
-
-
-    
 /* ORDER PAGE BACKGROUND */
 
 .order-page {
@@ -928,35 +785,3 @@ footer {
     text-align: center;
     margin: 0;
 }
-
-/* ORDER CONTAINER */
-
-.order-page .order-container {
-    max-width: 1000px;
-    width: 90%;
-    margin: 30px auto;
-    padding: 25px;
-    background-color: #153f32;
-    color: white;
-    border-radius: 10px;
-    box-sizing: border-box;
-}
-
-/* ORDER HEADING */
-
-.order-page .order-container h2 {
-    text-align: center;
-    color: #f5d58a;
-    font-size: 30px;
-}
-
-/* ORDER SECTIONS */
-
-.order-page .order-container h3 {
-    text-align: center;
-    color: #f5d58a;
-    margin-top: 30px;
-    border-bottom: 1px solid #d6b36a;
-    padding-bottom: 10px;
-}
-
