@@ -893,3 +893,12 @@ footer {
     background-attachment: fixed;
     min-height: 100vh;
 }
+
+.order-page {
+    background-image: url("images/marble.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
