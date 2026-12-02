@@ -709,3 +709,24 @@ nav {
     text-align: left;
 }
 
+.continue-order {
+    text-align: center;
+    padding: 25px 0;
+}
+
+.continue-order a {
+    display: inline-block;
+    background-color: #d6b36a;
+    color: #153f32;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.continue-order a:hover {
+    background-color: #f5d58a;
+    color: #153f32;
+}
+
