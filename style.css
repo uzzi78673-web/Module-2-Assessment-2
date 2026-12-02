@@ -868,10 +868,9 @@ footer {
     background-color: #153f32;
     color: #ffffff;
     text-align: center;
-    padding: 10px;
+    padding: 15px;
     width: 100%;
-    margin: 30px 0 0 0;
-    border-radius: 8px;
+    margin: 0;
     box-sizing: border-box;
     position: relative;
 }
