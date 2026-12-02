@@ -1,135 +1,158 @@
 
-Uzair Ismail
-15:49 (1 hour ago)
-to me
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | The Food Corner</title>
-    <link rel="stylesheet" href="css/style.css">
+
+    <title>Contact Us | Saffron & Slate</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <nav class="navbar">
-        <h1 class="logo">The Food Corner 🍽️</h1>
+<!-- HEADER -->
 
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="menu.html">Our Menu</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
-        </ul>
+<header>
+    <h1>SAFFRON & SLATE</h1>
+    <p class="tagline">Good food. Good mood.</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#menu">Our Menu</a>
+        <a href="contact.html">Contact Us</a>
     </nav>
 </header>
 
-<section class="page-banner">
-    <h2>Contact Us</h2>
-    <p>We would love to hear from you!</p>
+
+<!-- CONTACT INTRODUCTION -->
+
+<section class="contact-hero">
+
+    <h2>Get In Touch</h2>
+
+    <p>
+        We'd love to hear from you!
+        Contact us for enquiries, reservations or any questions.
+    </p>
+
 </section>
 
-<section class="contact-section section">
 
-    <div class="contact-details">
+<!-- CONTACT INFORMATION -->
 
-        <p class="small-heading">GET IN TOUCH</p>
-        <h2>Let's Talk!</h2>
+<section class="contact-section">
 
-        <p>
-            Have a question, suggestion or feedback?
-            Get in touch with our friendly team.
-        </p>
+    <h2>Contact Information</h2>
 
-        <div class="contact-item">
-            <h3>📍 Our Location</h3>
-            <p>Johannesburg, South Africa</p>
+    <div class="contact-container">
+
+        <div class="contact-card">
+
+            <h3>Visit Us</h3>
+
+            <p>
+                Saffron & Slate Restaurant<br>
+                Add your restaurant address here
+            </p>
+
         </div>
 
-        <div class="contact-item">
-            <h3>📞 Phone Number</h3>
-            <p>011 123 4567</p>
+
+        <div class="contact-card">
+
+            <h3>Call Us</h3>
+
+            <p>
+                Add your restaurant phone number
+            </p>
+
         </div>
 
-        <div class="contact-item">
-            <h3>✉️ Email Address</h3>
-            <p>info@thefoodcorner.co.za</p>
+
+        <div class="contact-card">
+
+            <h3>Email Us</h3>
+
+            <p>
+                Add your restaurant email address
+            </p>
+
         </div>
 
-        <div class="contact-item">
-            <h3>🕒 Opening Hours</h3>
-            <p>Monday - Sunday: 09:00 - 21:00</p>
+
+        <div class="contact-card">
+
+            <h3>Opening Hours</h3>
+
+            <p>
+                Monday – Friday: 09:00 – 21:00<br>
+                Saturday – Sunday: 09:00 – 22:00
+            </p>
+
         </div>
 
     </div>
 
-    <div class="contact-form-container">
+</section>
 
-        <h2>Send Us a Message</h2>
 
-        <form class="contact-form" action="#" method="get">
+<!-- CONTACT FORM -->
 
-            <label for="name">Full Name</label>
+<section class="contact-form-section">
 
-            <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="Enter your full name"
-                required
-            >
+    <h2>Send Us a Message</h2>
 
-            <label for="email">Email Address</label>
+    <p>
+        Have a question or special request?
+        Complete the form below.
+    </p>
 
-            <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="Enter your email address"
-                required
-            >
+    <form action="#" method="post">
 
-            <label for="subject">Subject</label>
+        <label for="name">Full Name</label>
+        <input type="text" id="name"
+               name="name" placeholder="Enter your name" required>
 
-            <input
-                type="text"
-                id="subject"
-                name="subject"
-                placeholder="Enter the subject"
-                required
-            >
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+               name="email" placeholder="Enter your email" required>
 
-            <label for="message">Your Message</label>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone"
+               name="phone" placeholder="Enter your phone number">
 
-            <textarea
-                id="message"
-                name="message"
-                placeholder="Write your message here..."
-                required
-            ></textarea>
+        <label for="subject">Subject</label>
+        <input type="text" id="subject"
+               name="subject" placeholder="Enter subject">
 
-            <button type="submit" class="btn">
-                Send Message
-            </button>
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required></textarea>
 
-        </form>
+        <button type="submit">Send Message</button>
 
-        <p class="form-note">
-            This is a demonstration contact form. It does not send
-            messages to a real restaurant.
-        </p>
-
-    </div>
+    </form>
 
 </section>
+
+
+<!-- FOOTER -->
 
 <footer>
-    <h3>The Food Corner</h3>
-    <p>Fresh Food. Great Taste. Happy Customers.</p>
-    <p>&copy; 2026 The Food Corner. All Rights Reserved.</p>
+
+    <h2>SAFFRON & SLATE</h2>
+
+    <p>Good food. Good mood.</p>
+
+    <p>Thank you for choosing us!</p>
+
+    <p>© 2026 Saffron & Slate</p>
+
 </footer>
 
 </body>
