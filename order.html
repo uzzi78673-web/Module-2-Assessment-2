@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +8,7 @@
     <title>Place Your Order | Saffron & Slate</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header>
@@ -26,70 +28,155 @@
 </nav>
 
 <main class="order-container">
-    <h2>Customise Your Meal</h2>
-    <p>Make your meal extra special by choosing some delicious extras!</p>
+
+    <h2>Place Your Order</h2>
+    <p class="intro">Choose your favourite meals and extras below.</p>
 
     <form action="thank-you.html" method="get">
 
-        <h3>Choose Your Extras</h3>
+        <!-- STARTERS -->
+        <h3>Starters</h3>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Halloumi Fries">
+            Halloumi Fries - R75</label>
+            Quantity: <input type="number" name="halloumi" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Shrimp Popcorn">
+            Shrimp Popcorn - R89</label>
+            Quantity: <input type="number" name="shrimp" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Fresh Garden Salad">
+            Fresh Garden Salad - R65</label>
+            Quantity: <input type="number" name="salad" min="1" value="1">
+        </div>
+
+        <!-- MAINS -->
+        <h3>Main Meals</h3>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Gourmet Slides">
+            Gourmet Slides - R95</label>
+            Quantity: <input type="number" name="slides" min="1" value="1">
+            <select name="meat">
+                <option value="Beef">Beef</option>
+                <option value="Chicken">Chicken</option>
+            </select>
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Gourmet Burger">
+            Gourmet Burger - R125</label>
+            Quantity: <input type="number" name="burger" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Grilled Chicken">
+            Grilled Chicken - R145</label>
+            Quantity: <input type="number" name="chicken" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Chicken Pasta">
+            Creamy Chicken & Mushroom Pasta - R135</label>
+            Quantity: <input type="number" name="pasta" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Margherita Pizza">
+            Margherita Pizza - R110</label>
+            Quantity: <input type="number" name="pizza" min="1" value="1">
+        </div>
+
+        <!-- DESSERTS -->
+        <h3>Desserts</h3>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Chocolate Mousse">
+            Chocolate Mousse - R58</label>
+            Quantity: <input type="number" name="mousse" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Lava Cake">
+            Chocolate Lava Cake - R75</label>
+            Quantity: <input type="number" name="lava" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Waffles">
+            Belgian Waffles - R75</label>
+            Quantity: <input type="number" name="waffles" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Malva Pudding">
+            Malva Pudding - R65</label>
+            Quantity: <input type="number" name="malva" min="1" value="1">
+        </div>
+
+        <!-- DRINKS -->
+        <h3>Drinks</h3>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Mocktail">
+            Mocktail - R55</label>
+            Quantity: <input type="number" name="mocktail" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Milkshake">
+            Milkshake - R48</label>
+            Quantity: <input type="number" name="milkshake" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Lemonade">
+            Lemonade - R35</label>
+            Quantity: <input type="number" name="lemonade" min="1" value="1">
+        </div>
+
+        <div class="order-item">
+            <label><input type="checkbox" name="item" value="Ice Tea">
+            Ice Tea - R38</label>
+            Quantity: <input type="number" name="icetea" min="1" value="1">
+        </div>
+
+        <!-- EXTRAS -->
+        <h3>Additional Extras</h3>
 
         <ul class="extras-list">
-            <li>
-                <label>
-                    <input type="checkbox" name="extras" value="Chips">
-                    Extra chips – R25
-                </label>
-            </li>
+            <li><label><input type="checkbox" name="extras" value="Chips">
+            Extra Chips - R25</label></li>
 
-            <li>
-                <label>
-                    <input type="checkbox" name="extras" value="Cheddar cheese">
-                    Cheddar cheese – R15
-                </label>
-            </li>
+            <li><label><input type="checkbox" name="extras" value="Cheddar Cheese">
+            Cheddar Cheese - R15</label></li>
 
-            <li>
-                <label>
-                    <input type="checkbox" name="extras" value="Mozzarella cheese">
-                    Mozzarella cheese – R18
-                </label>
-            </li>
+            <li><label><input type="checkbox" name="extras" value="Mozzarella">
+            Mozzarella Cheese - R18</label></li>
 
-            <li>
-                <label>
-                    <input type="checkbox" name="extras" value="Mushrooms">
-                    Extra mushrooms – R15
-                </label>
-            </li>
+            <li><label><input type="checkbox" name="extras" value="Mushrooms">
+            Extra Mushrooms - R15</label></li>
 
-            <li>
-                <label>
-                    <input type="checkbox" name="extras" value="Pineapple">
-                    Pineapple slice – R10
-                </label>
-            </li>
+            <li><label><input type="checkbox" name="extras" value="Pineapple">
+            Pineapple Slice - R10</label></li>
 
-            <li>
-                <label>
-                    <input type="checkbox" name="extras" value="Fried egg">
-                    Fried egg – R15
-                </label>
-            </li>
+            <li><label><input type="checkbox" name="extras" value="Fried Egg">
+            Fried Egg - R15</label></li>
 
-            <li>
-                <label>
-                    <input type="checkbox" name="extras" value="Cooldrink">
-                    Cooldrink – R20
-                </label>
-            </li>
+            <li><label><input type="checkbox" name="extras" value="Cooldrink">
+            Cooldrink - R20</label></li>
         </ul>
 
+        <!-- SPECIAL REQUESTS -->
         <h3>Special Requests</h3>
-        <p>Do you have any special instructions for preparing your meal?</p>
 
-        <textarea name="special-requests"
-                  rows="5"
-                  placeholder="Example: No onions, extra sauce, sauce on the side..."></textarea>
+        <textarea name="special-requests" rows="5"
+        placeholder="Example: No onions, extra sauce, sauce on the side..."></textarea>
 
         <button type="submit" class="order-button">
             Place Order
@@ -104,3 +191,4 @@
 
 </body>
 </html>
+
