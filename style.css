@@ -833,3 +833,35 @@ nav {
     color: #153f32;
 }
 
+.thank-you-container {
+    max-width: 650px;
+    margin: 80px auto;
+    padding: 40px;
+    text-align: center;
+    background-color: #153f32;
+    border: 2px solid #d6b36a;
+    border-radius: 10px;
+    color: white;
+}
+
+.thank-you-container h2 {
+    color: #d6b36a;
+    font-size: 28px;
+}
+
+.thank-you-container p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.home-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background-color: #d6b36a;
+    color: #153f32;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
