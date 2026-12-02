@@ -1,12 +1,18 @@
 
+/* GENERAL SETTINGS */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: 'Georgia', serif;
+    font-family: Georgia, serif;
     background-color: #f7f3e9;
     color: #263d32;
 }
@@ -15,14 +21,14 @@ body {
 
 header {
     background-color: #183d30;
-    color: #f7f3e9;
+    color: white;
     text-align: center;
-    padding: 30px 15px;
+    padding: 25px 15px;
 }
 
 header h1 {
+    font-size: 30px;
     letter-spacing: 5px;
-    font-size: 32px;
 }
 
 .tagline {
@@ -31,6 +37,8 @@ header h1 {
     font-style: italic;
 }
 
+/* NAVIGATION */
+
 nav {
     margin-top: 20px;
 }
@@ -38,45 +46,113 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin: 0 12px;
-    font-size: 15px;
+    margin: 0 8px;
+    padding: 8px;
+    display: inline-block;
 }
 
 nav a:hover {
     color: #d6b56d;
 }
 
-/* HERO SECTION */
+/* HERO */
 
 .hero {
-    text-align: center;
-    padding: 100px 20px;
     background: linear-gradient(
-        rgba(24, 61, 48, 0.82),
-        rgba(24, 61, 48, 0.82)
+        rgba(24, 61, 48, 0.75),
+        rgba(24, 61, 48, 0.75)
     ), url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0");
+
     background-size: cover;
     background-position: center;
+
+    min-height: 450px;
     color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px;
 }
 
 .hero h2 {
-    font-size: 40px;
+    font-size: 42px;
     margin-bottom: 15px;
 }
 
 .hero p {
-    margin-bottom: 30px;
+    margin-bottom: 15px;
+    line-height: 1.6;
 }
 
-.menu-button {
+/* BUTTONS */
+
+.button {
     display: inline-block;
     background-color: #d6b56d;
     color: #183d30;
-    padding: 13px 25px;
     text-decoration: none;
+    padding: 14px 25px;
+    margin-top: 15px;
     border-radius: 5px;
-    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #b58c40;
+}
+
+/* PAGE BANNERS */
+
+.page-banner {
+    background-color: #e9e3d5;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h2 {
+    font-size: 36px;
+    color: #183d30;
+    margin-bottom: 15px;
+}
+
+.page-banner p {
+    line-height: 1.6;
+}
+
+/* INTRODUCTION */
+
+.introduction {
+    text-align: center;
+    padding: 60px 20px;
+    line-height: 1.8;
+}
+
+.introduction h2 {
+    margin-bottom: 15px;
+}
+
+/* CATEGORY LINKS */
+
+.category-links {
+    margin-top: 25px;
+}
+
+.category-links a {
+    display: inline-block;
+    background-color: #183d30;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 7px;
+    border-radius: 5px;
+}
+
+.category-links a:hover {
+    background-color: #d6b56d;
+    color: #183d30;
 }
 
 /* MENU */
@@ -86,149 +162,133 @@ nav a:hover {
     text-align: center;
 }
 
-.menu-section h2 {
-    font-size: 32px;
-}
-
-.intro {
-    margin: 12px 0 25px;
-}
-
-.categories {
-    margin-bottom: 30px;
-}
-
-.categories button {
-    background: #183d30;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    margin: 5px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.categories button:hover {
-    background: #d6b56d;
-    color: #183d30;
+.menu-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
 }
 
 /* MENU CARDS */
 
-.menu-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 25px;
+.menu-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
     text-align: left;
+    padding-bottom: 20px;
 }
 
-.menu-card {
-    background: white;
-    border-radius: 10px;
-    padding: 22px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
 }
 
 .menu-card h3 {
     color: #183d30;
-    margin-bottom: 10px;
+    padding: 15px 15px 5px;
 }
 
 .menu-card p {
-    line-height: 1.6;
-    margin-bottom: 12px;
+    padding: 10px 15px;
+    font-size: 14px;
+    line-height: 1.7;
 }
 
-.price {
+.menu-card h4 {
     color: #a47a2c;
-    font-weight: bold;
+    padding: 5px 15px;
     font-size: 19px;
 }
 
-.menu-card button {
-    display: block;
-    width: 100%;
-    margin-top: 15px;
-    padding: 12px;
-    background: #183d30;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
+/* CONTENT */
 
-.menu-card button:hover {
-    background: #d6b56d;
-    color: #183d30;
-}
-
-/* ORDER */
-
-.order-section {
-    background: #e9e3d5;
-    padding: 50px 7%;
-    text-align: center;
-}
-
-.order-section h2 {
-    margin-bottom: 20px;
-}
-
-#cart-items {
-    margin: 20px auto;
-    max-width: 500px;
-}
-
-.cart-row {
-    display: flex;
-    justify-content: space-between;
-    gap: 15px;
-    padding: 10px;
-    border-bottom: 1px solid #c9c1b2;
-}
-
-.order-button {
-    margin-top: 20px;
-    padding: 14px 30px;
-    background: #183d30;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-/* ABOUT */
-
-.about-section {
-    padding: 50px 10%;
+.content-section {
+    max-width: 900px;
+    margin: auto;
+    padding: 55px 25px;
     text-align: center;
     line-height: 1.8;
+}
+
+.content-section h2 {
+    color: #183d30;
+    margin: 25px 0 15px;
+}
+
+/* CONTACT FORM */
+
+form {
+    max-width: 550px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background-color: #183d30;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+form button:hover {
+    background-color: #d6b56d;
+    color: #183d30;
 }
 
 /* FOOTER */
 
 footer {
-    background: #183d30;
+    background-color: #183d30;
     color: white;
     text-align: center;
-    padding: 30px;
-    line-height: 1.8;
+    padding: 35px 20px;
+    line-height: 2;
 }
 
-/* MOBILE */
+footer h2 {
+    color: #d6b56d;
+    letter-spacing: 3px;
+}
+
+/* MOBILE DESIGN */
 
 @media (max-width: 600px) {
+
     header h1 {
-        font-size: 24px;
+        font-size: 23px;
     }
 
     nav a {
-        display: inline-block;
-        margin: 8px;
+        margin: 5px;
+        font-size: 13px;
     }
 
     .hero h2 {
-        font-size: 29px;
+        font-size: 30px;
+    }
+
+    .page-banner h2 {
+        font-size: 28px;
     }
 
     .menu-section {
