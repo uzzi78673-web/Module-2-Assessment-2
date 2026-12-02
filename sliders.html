@@ -1,31 +1,72 @@
-<body class="body-menu-items">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MY RECIPE BOOK | Meals | Grilled Cheese</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontAwesome/css/all.css">
+</head>
+
+<body class="body-menu">
 
     <div class="header">
-        <a href="starter.html">
         <a href="starters.html">
             <i class="fa-solid fa-left-long"></i>
         </a>
-    </div>
-@@ -31,7 +31,6 @@ <h1>Gourmet Slides</h1>
-            <div class="menu-details-info">
-                <p><b>Serving size:</b> 3 </p>
-                <p style="float: right;"><b>Price:</b>R95.00</p>
+        </div>
 
-                <p>Three Juicy mini beef patties or juicy pulled chicken served on a soft toasted brioche buns, topped with melted cheddar cheese, caramelised onions, fresh 
-                lettuce and our signature burger sauce.</p>
+    <div id="menu">
+        <div class="menu-details">
+            <img src="images/beefsliderstarter.jpeg">
+            <h1>Gourmet Sliders</h1>
+
+            <div class="menu-details-info">
+                <p><b>Serving:</b> 3</p>
+                <p style="float: right;"><b>Price:</b> R95</p>
             </div>
-@@ -54,14 +53,11 @@ <h2>Extras</h2>
-                 <input id="check-02" type="checkbox">
-                <label for="check-02">Jalapenos- R10</label>
-                <br>
-                <input id="check-03" type="checkbox">
-                <label for="check-03">Extra burger Sauce - R8</label>
-                <br>
-                 <input id="check-04" type="checkbox">
-                <label for="check-04">Extra burger Sauce - R8</label>
-                <br>
-                 <input id="check-05" type="checkbox">
-                <label for="check-05">Extra Slider- R28</label>
-                <label for="check-04">Extra Slider- R28</label>
-             </div>
+
+            <div class="menu-details-description">
+                <p>Three juicy mini beef patties or pulled chicken served on soft toasted brioche buns, topped with melted chedder cheese, caramilised onions, fresh 
+                lettuce and our signature burger sauce </p>
+            </div>
+
+            <div class="menu-details-options">
+            <h2>Select an option</h2>
+            <label>
+            <input type="radio" name="meat" value="Beef">
+            Beef
+           </label>
+             <br>
+            <label>
+            <input type="radio" name="meat" value="Chicken">
+            Chicken
+        </label>
+            </div>
+           
+            <div class="menu-details-options">
+                <h2>Extras</h2>
+<label>
+            <input type="checkbox" name="extras" value="Extra Cheese">
+            Extra Cheese - R12
+        </label>
+        <br>
+        <label>
+            <input type="checkbox" name="extras" value="Jalapenos">
+            Jalapenos - R10
+        </label>
+        <br>
+        <label>
+            <input type="checkbox" name="extras" value="Extra Burger Sauce">
+            Extra Burger Sauce - R8
+        </label>
+        <br>
+        <label>
+            <input type="checkbox" name="extras" value="Extra Slider">
+            Extra Slider - R28
+        </label>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
 
