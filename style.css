@@ -731,3 +731,21 @@ nav {
     color: #153f32;
 }
 
+.back-arrow {
+    text-align: left;
+    margin: 15px 0 15px 25px;
+    padding: 0;
+}
+
+.back-arrow a,
+.back-arrow a:visited,
+.back-arrow a:active {
+    color: #d6b36a;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.back-arrow a:hover {
+    color: white;
+}
